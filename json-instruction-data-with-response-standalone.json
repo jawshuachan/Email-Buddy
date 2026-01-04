@@ -1,0 +1,650 @@
+[
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: Limited-time promotion: upgrade offer. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.77, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Urgent: deadline changed\nBody: Can you join the meeting at 4:15 PM today? Please confirm.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Utility bill due\nBody: This is a reminder that your subscription renews on 2026-01-14.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.91, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Utility bill due\nBody: Your electricity bill is due on 2026-02-02. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.83, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Promotion: 20% off\nBody: Limited-time promotion: free trial. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.72, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.94, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 2:00 PM\nBody: We need your review ASAP. Deadline is 2026-01-25.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Rental payment confirmation\nBody: Your electricity bill is due on 2026-01-24. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.77, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.84, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Schedule confirmation\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.9, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: You're invited to our event on 2026-01-27. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.63, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Your receipt from Spotify\nBody: Your electricity bill is due on 2026-01-14. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Invoice #5489 overdue\nBody: Your payment for ElectricityCo could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.86, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Promotion: bundle discount\nBody: Here's your weekly digest on security.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.61, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Newsletter: data science\nBody: Limited-time promotion: 20% off. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.75, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: New blog post\nBody: Welcome to Notion! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.62, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Your weekly digest\nBody: Limited-time promotion: 20% off. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.78, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Tax document required\nBody: Hi, invoice #3127 is overdue. Please arrange payment by 2026-01-14.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Your receipt from Amazon\nBody: Your electricity bill is due on 2026-01-09. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.88, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Your receipt from Netflix\nBody: Your electricity bill is due on 2026-01-10. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Client escalation\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.78, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: You're invited to our event on 2026-01-30. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.61, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Subscription renewal notice\nBody: Your electricity bill is due on 2026-01-11. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.92, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Invoice #9483 overdue\nBody: This is a reminder that your subscription renews on 2026-01-10.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Utility bill due\nBody: Your electricity bill is due on 2026-01-24. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Urgent: deadline changed\nBody: We need your review ASAP. Deadline is 2026-01-31.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.81, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Your weekly digest\nBody: Check out our latest blog post about AI tools.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.8, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Rental payment confirmation\nBody: Attached is your receipt for Google. Total amount: $120.05.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.77, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Payment reminder\nBody: Hi, invoice #3283 is overdue. Please arrange payment by 2026-01-17.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.9, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Invoice #1481 overdue\nBody: Your payment for Amazon could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.76, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Payment reminder\nBody: Your payment for Spotify could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.9, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Payment reminder\nBody: Your payment for Spotify could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.89, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: Here's your weekly digest on cloud computing.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.76, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Rental payment confirmation\nBody: This is a reminder that your subscription renews on 2026-01-21.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.9, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.86, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.83, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Invoice #8143 overdue\nBody: Your electricity bill is due on 2026-01-31. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.92, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: We need your review ASAP. Deadline is 2026-01-22.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.81, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Bank statement available\nBody: Hi, invoice #1154 is overdue. Please arrange payment by 2026-02-01.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Urgent: deadline changed\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.81, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 4:15 PM\nBody: Can you join the meeting at 9:00 AM today? Please confirm.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.79, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: You're invited to our event on 2026-01-24. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.65, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Schedule confirmation\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.94, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Invoice #5917 overdue\nBody: Hi, invoice #8090 is overdue. Please arrange payment by 2026-01-27.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Check out our latest blog post about AI tools.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.72, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Schedule confirmation\nBody: Please send an update on the project status by 10:30 AM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.85, \"reason\": \"Work coordination or update\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Limited-time promotion: upgrade offer. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.68, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Subscription renewal notice\nBody: Your payment for Google could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.79, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Welcome to Figma\nBody: Check out our latest blog post about AI tools.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.68, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 10:30 AM\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.84, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.81, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Welcome to Google Workspace\nBody: Here's your weekly digest on security.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.82, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: Here's your weekly digest on student life.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.68, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Payment reminder\nBody: Attached is your receipt for TelcoCo. Total amount: $404.99.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.93, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: New blog post\nBody: Check out our latest blog post about productivity.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.74, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Limited-time promotion: free trial. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.77, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.83, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 9:00 AM\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.88, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.86, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: Check out our latest blog post about AI tools.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.65, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.79, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Schedule confirmation\nBody: Please send an update on the project status by 6:00 PM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Production incident\nBody: We need your review ASAP. Deadline is 2026-01-29.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.8, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Welcome to Google Workspace\nBody: You're invited to our event on 2026-01-11. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 10:30 AM\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.84, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Limited-time promotion: 20% off. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.71, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: Please send an update on the project status by 4:15 PM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.94, \"reason\": \"Work coordination or update\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Bank statement available\nBody: This is a reminder that your subscription renews on 2026-01-28.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Welcome to Google Workspace! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.66, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Urgent: deadline changed\nBody: Please send an update on the project status by 9:00 AM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.83, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 2:00 PM\nBody: Can you join the meeting at 4:15 PM today? Please confirm.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Utility bill due\nBody: Your electricity bill is due on 2026-01-16. Please pay to avoid late fees.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.81, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.82, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: Limited-time promotion: bundle discount. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.78, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.79, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Production incident\nBody: Please send an update on the project status by 4:15 PM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.9, \"reason\": \"Work coordination or update\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Client escalation\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Newsletter: security\nBody: Here's your weekly digest on student life.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.83, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Promotion: upgrade offer\nBody: Limited-time promotion: free trial. Terms apply.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.81, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: Welcome to Notion! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.66, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: Welcome to Slack! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Production incident\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.81, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Event invitation\nBody: You're invited to our event on 2026-01-16. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.71, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Subscription renewal notice\nBody: Hi, invoice #1651 is overdue. Please arrange payment by 2026-01-23.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.88, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Urgent: deadline changed\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.85, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: Welcome to Notion! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.71, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Payment reminder\nBody: Attached is your receipt for ElectricityCo. Total amount: $267.26.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.76, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Client escalation\nBody: We need your review ASAP. Deadline is 2026-01-23.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.8, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: Can you join the meeting at 4:15 PM today? Please confirm.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.84, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: New blog post\nBody: Here's your weekly digest on cloud computing.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.84, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Client escalation\nBody: We need your review ASAP. Deadline is 2026-01-26.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.79, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.86, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Promotion: 20% off\nBody: You're invited to our event on 2026-01-23. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.65, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.85, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Bank statement available\nBody: Your payment for Amazon could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.77, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Meeting moved to 2:00 PM\nBody: Please send an update on the project status by 6:00 PM.",
+        "output": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.89, \"reason\": \"Work coordination or update\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Work coordination or update\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Schedule confirmation\nBody: We need your review ASAP. Deadline is 2026-01-30.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Please review ASAP\nBody: Client is escalating this issue. Please respond today.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.8, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.91, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Utility bill due\nBody: Your payment for ElectricityCo could not be processed. Update your card details.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.9, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"medium\", \"confidence\": 0.8, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Newsletter: security\nBody: Welcome to GitHub! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.68, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Community updates\nBody: You're invited to our event on 2026-01-23. Register if interested.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.66, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Subscription renewal notice\nBody: Hi, invoice #9621 is overdue. Please arrange payment by 2026-01-28.",
+        "output": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.86, \"reason\": \"Billing/payment related email\"}",
+        "model_response": "{\"category\": \"admin\", \"urgency\": \"high\", \"confidence\": 0.87, \"reason\": \"Billing/payment related email\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Action required today\nBody: There is a production incident affecting users. Please investigate immediately.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.92, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Survey request\nBody: Here's your weekly digest on student life.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.68, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Welcome to GitHub\nBody: Welcome to Figma! Let's get you started.",
+        "output": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.72, \"reason\": \"Newsletter, event, or general information\"}",
+        "model_response": "{\"category\": \"other\", \"urgency\": \"low\", \"confidence\": 0.69, \"reason\": \"Newsletter, event, or general information\"}"
+    },
+    {
+        "instruction": "You are an email triage assistant. Return ONLY a single JSON object with keys: category (admin|work|other), urgency (low|medium|high), confidence (0-1), reason (string). No extra text, no markdown.",
+        "input": "Subject: Project update needed\nBody: Can you join the meeting at 9:00 AM today? Please confirm.",
+        "output": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}",
+        "model_response": "{\"category\": \"work\", \"urgency\": \"high\", \"confidence\": 0.89, \"reason\": \"Time-sensitive work action required\"}"
+    }
+]
